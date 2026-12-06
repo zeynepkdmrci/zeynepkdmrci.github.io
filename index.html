@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zeynep Küçükdemirci | Bilgisayar Mühendisliği</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#0B111E',
+            navy: '#121B2E',
+            champagne: '#D4AF37',
+            cream: '#F5F2EB',
+            slateMuted: '#94A3B8'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #0B111E;
+      color: #F5F2EB;
+    }
+    .gold-border {
+      border: 1px solid rgba(212, 175, 55, 0.25);
+    }
+    .gold-glow:hover {
+      border-color: rgba(212, 175, 55, 0.65);
+      box-shadow: 0 10px 30px -10px rgba(212, 175, 55, 0.15);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-champagne selection:text-obsidian">
+
+  <!-- Üst Menü -->
+  <header class="fixed top-0 w-full z-50 bg-obsidian/85 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#" class="font-serif text-2xl font-bold tracking-wide text-cream">
+        Zeynep <span class="text-champagne">K.</span>
+      </a>
+      <nav class="hidden md:flex space-x-8 text-sm text-slateMuted">
+        <a href="#hakkimda" class="hover:text-champagne transition">Hakkımda</a>
+        <a href="#ilgi-alanlari" class="hover:text-champagne transition">İlgi Alanlarım</a>
+        <a href="#yol-haritasi" class="hover:text-champagne transition">Öğrenme Hedeflerim</a>
+        <a href="#iletisim" class="hover:text-champagne transition">İletişim</a>
+      </nav>
+      <a href="#iletisim" class="text-xs uppercase tracking-widest px-4 py-2 rounded-full gold-border text-champagne hover:bg-champagne hover:text-obsidian transition font-medium">
+        İletişime Geç
+      </a>
+    </div>
+  </header>
+
+  <!-- Giriş (Hero) Bölümü -->
+  <section class="min-h-screen flex items-center pt-20 px-6 relative overflow-hidden">
+    <!-- Klas Arka Plan Işık Vurgusu -->
+    <div class="absolute top-1/4 -left-20 w-96 h-96 bg-champagne/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-blue-900/20 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-5xl mx-auto w-full">
+      <p class="text-champagne uppercase tracking-[0.25em] text-xs font-medium mb-4">
+        Selçuk Üniversitesi • Bilgisayar Mühendisliği 1. Sınıf
+      </p>
+      <h1 class="font-serif text-5xl md:text-7xl font-bold leading-tight text-cream mb-6">
+        Zeynep Küçükdemirci
+      </h1>
+      <p class="text-lg md:text-xl text-slateMuted max-w-2xl leading-relaxed mb-10 font-light">
+        Teknolojiyi yaratıcı ve medyatik alanlarla birleştirmeyi hedefleyen bir bilgisayar mühendisliği öğrencisiyim. Yazılım dünyasının temellerini atarken dijital medya, tasarım ve modern programlama dilleri üzerine kendimi geliştiriyorum.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="#yol-haritasi" class="px-7 py-3.5 bg-champagne text-obsidian font-medium rounded-lg hover:bg-amber-400 transition">
+          Öğrenme Yolculuğum
+        </a>
+        <a href="#iletisim" class="px-7 py-3.5 bg-navy text-cream gold-border rounded-lg hover:border-champagne transition">
+          İletişim Bilgileri
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hakkımda Bölümü -->
+  <section id="hakkimda" class="py-24 px-6 border-t border-white/5 bg-navy/40">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-12 gap-12 items-center">
+      <div class="md:col-span-5">
+        <div class="p-8 rounded-2xl bg-navy gold-border">
+          <p class="text-champagne text-xs uppercase tracking-widest mb-2">Eğitim</p>
+          <h3 class="font-serif text-2xl font-semibold text-cream mb-1">Selçuk Üniversitesi</h3>
+          <p class="text-slateMuted text-sm mb-6">Bilgisayar Mühendisliği Bölümü • 1. Sınıf</p>
+          <div class="h-px bg-white/10 my-4"></div>
+          <p class="text-champagne text-xs uppercase tracking-widest mb-2">Odak Noktası</p>
+          <p class="text-cream text-sm">Dijital Medya Teknolojileri, Yazılım Geliştirme & Algoritmik Düşünme</p>
+        </div>
+      </div>
+      <div class="md:col-span-7">
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-cream mb-6">Hakkımda</h2>
+        <p class="text-slateMuted leading-relaxed mb-4">
+          Merhaba! Ben Zeynep. Selçuk Üniversitesi Bilgisayar Mühendisliği 1. sınıf öğrencisi olarak mühendislik temellerini ve algoritma mantığını öğreniyorum.
+        </p>
+        <p class="text-slateMuted leading-relaxed">
+          Bilgisayar mühendisliğinin yalnızca arka plan kodlamasından ibaret olmadığına; insanlara dokunan, görsel ve <span class="text-cream font-medium">medyatik alanlarla</span> birleştiğinde çok daha güçlü deneyimler sunduğuna inanıyorum. Önümüzdeki süreçte <span class="text-champagne font-medium">Python</span> ve <span class="text-champagne font-medium">Java</span> dillerinde yetkinlik kazanarak bu alanlarda özgün projeler üretmeyi amaçlıyorum.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- İlgi Alanlarım Bölümü -->
+  <section id="ilgi-alanlari" class="py-24 px-6 border-t border-white/5">
+    <div class="max-w-5xl mx-auto">
+      <div class="mb-14">
+        <p class="text-champagne text-xs uppercase tracking-widest mb-2">Keşif Alanları</p>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-cream">İlgi Duyduğum Medyatik Alanlar</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-7 rounded-2xl bg-navy gold-border gold-glow transition">
+          <div class="w-10 h-10 rounded-lg bg-champagne/10 text-champagne flex items-center justify-center font-serif text-xl font-bold mb-5">01</div>
+          <h3 class="font-serif text-2xl font-semibold text-cream mb-3">Dijital Medya & İçerik Teknolojileri</h3>
+          <p class="text-slateMuted text-sm leading-relaxed">
+            Yeni nesil medya platformları, dijital yayıncılık araçları ve teknoloji ile iletişimin kesiştiği yaratıcı çözümler.
+          </p>
+        </div>
+
+        <div class="p-7 rounded-2xl bg-navy gold-border gold-glow transition">
+          <div class="w-10 h-10 rounded-lg bg-champagne/10 text-champagne flex items-center justify-center font-serif text-xl font-bold mb-5">02</div>
+          <h3 class="font-serif text-2xl font-semibold text-cream mb-3">Kullanıcı Deneyimi & Web Tasarımı</h3>
+          <p class="text-slateMuted text-sm leading-relaxed">
+            Estetik, sade ve kullanıcı dostu dijital arayüzler tasarlayarak yazılımı görsel bir hikayeye dönüştürmek.
+          </p>
+        </div>
+
+        <div class="p-7 rounded-2xl bg-navy gold-border gold-glow transition">
+          <div class="w-10 h-10 rounded-lg bg-champagne/10 text-champagne flex items-center justify-center font-serif text-xl font-bold mb-5">03</div>
+          <h3 class="font-serif text-2xl font-semibold text-cream mb-3">İnteraktif Uygulamalar</h3>
+          <p class="text-slateMuted text-sm leading-relaxed">
+            Görsel işleme, sosyal etkileşim ve multimedya odaklı yazılım projeleri geliştirme vizyonu.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Öğrenme Yol Haritası & Gelecek Projeler -->
+  <section id="yol-haritasi" class="py-24 px-6 border-t border-white/5 bg-navy/40">
+    <div class="max-w-5xl mx-auto">
+      <div class="mb-14">
+        <p class="text-champagne text-xs uppercase tracking-widest mb-2">Gelişim Süreci</p>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-cream">Öğrenme Hedeflerim & İlk Projeler</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Python Kartı -->
+        <div class="p-8 rounded-2xl bg-obsidian gold-border">
+          <div class="flex justify-between items-center mb-4">
+            <h3 class="font-serif text-2xl font-bold text-cream">Python</h3>
+            <span class="text-xs px-3 py-1 rounded-full bg-champagne/15 text-champagne">Hedef Dil #1</span>
+          </div>
+          <p class="text-slateMuted text-sm leading-relaxed mb-6">
+            Okunabilir yapısı ve geniş kütüphane desteğiyle otomasyon, veri işleme ve medya odaklı hızlı prototipler geliştirmek için öğrenme planımda ilk sırada yer alıyor.
+          </p>
+          <div class="text-xs text-slateMuted border-t border-white/10 pt-4">
+            Durum: <span class="text-cream">Temel kavramlar & algoritmalar aşamasında</span>
+          </div>
+        </div>
+
+        <!-- Java Kartı -->
+        <div class="p-8 rounded-2xl bg-obsidian gold-border">
+          <div class="flex justify-between items-center mb-4">
+            <h3 class="font-serif text-2xl font-bold text-cream">Java</h3>
+            <span class="text-xs px-3 py-1 rounded-full bg-champagne/15 text-champagne">Hedef Dil #2</span>
+          </div>
+          <p class="text-slateMuted text-sm leading-relaxed mb-6">
+            Nesne Yönelimli Programlama (OOP) mantığını sağlam temellere oturtmak ve ölçeklenebilir uygulamalar geliştirmek için odaklandığım ikinci temel dil.
+          </p>
+          <div class="text-xs text-slateMuted border-t border-white/10 pt-4">
+            Durum: <span class="text-cream">Öğrenme planına dahil edildi</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Yakında Projeler Alanı -->
+      <div class="mt-8 p-6 rounded-2xl bg-navy/60 border border-dashed border-champagne/40 text-center">
+        <p class="text-cream font-medium mb-1">Portfolyo Projeleri Yakında Burada</p>
+        <p class="text-slateMuted text-sm">
+          1. sınıf çalışmalarım ve Python / Java pratiklerim ilerledikçe geliştirdiğim ilk projeleri bu alanda paylaşacağım.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- İletişim Bölümü -->
+  <section id="iletisim" class="py-24 px-6 border-t border-white/5">
+    <div class="max-w-3xl mx-auto text-center">
+      <p class="text-champagne text-xs uppercase tracking-widest mb-2">Bağlantı Kurun</p>
+      <h2 class="font-serif text-4xl font-bold text-cream mb-4">İletişim</h2>
+      <p class="text-slateMuted mb-10">
+        Projeler, iş birlikleri, öğrenci toplulukları veya tanışmak için bana aşağıdaki kanallardan ulaşabilirsiniz.
+      </p>
+
+      <div class="grid sm:grid-cols-3 gap-4 text-left">
+        <a href="mailto:zeynepkucukdemirci41@gmail.com" class="p-5 rounded-xl bg-navy gold-border gold-glow transition block">
+          <p class="text-xs text-champagne uppercase tracking-wider mb-1">E-Posta</p>
+          <p class="text-sm text-cream font-medium truncate">zeynepkucukdemirci41@gmail.com</p>
+        </a>
+
+        <a href="https://www.linkedin.com/in/zeynep-k%C3%BC%C3%A7%C3%BCkdemirci-14036b454/" target="_blank" class="p-5 rounded-xl bg-navy gold-border gold-glow transition block">
+          <p class="text-xs text-champagne uppercase tracking-wider mb-1">LinkedIn</p>
+          <p class="text-sm text-cream font-medium">Zeynep Küçükdemirci</p>
+        </a>
+
+        <a href="https://github.com/zeynepkdmrci" target="_blank" class="p-5 rounded-xl bg-navy gold-border gold-glow transition block">
+          <p class="text-xs text-champagne uppercase tracking-wider mb-1">GitHub</p>
+          <p class="text-sm text-cream font-medium">github.com/zeynepkdmrci</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Alt Bilgi -->
+  <footer class="py-8 px-6 border-t border-white/10 text-center text-xs text-slateMuted">
+    <p>© 2026 Zeynep Küçükdemirci • Selçuk Üniversitesi Bilgisayar Mühendisliği</p>
+  </footer>
+
+</body>
+</html>
